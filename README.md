@@ -34,3 +34,11 @@ I'm a passionate CSE student interested in programming, software development, an
 I believe in learning every day, improving step by step, and turning ideas into reality.
 
 **Learning • Building • Exploring • Growing **
+## 🤝 Let's Connect!
+
+I'm always open to connecting with fellow developers, learning new things, and exploring opportunities.
+
+- 💼 LinkedIn: [Connect with me](www.linkedin.com/in/poojitha-dev)
+- 💻 GitHub: [Follow me](gpoojitha290823-sudo)
+
+**Let's learn, share, and grow together! **
