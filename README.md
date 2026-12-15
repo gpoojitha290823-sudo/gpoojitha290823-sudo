@@ -39,6 +39,6 @@ I believe in learning every day, improving step by step, and turning ideas into 
 I'm always open to connecting with fellow developers, learning new things, and exploring opportunities.
 
 - 💼 LinkedIn: [Connect with me](www.linkedin.com/in/poojitha-dev)
-- 💻 GitHub: [Follow me](gpoojitha290823-sudo)
+- 💻 GitHub: [Follow me](https://github.com/gpoojitha290823-sudo/Poojitha-Bai.git)
 
 **Let's learn, share, and grow together! **
